@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAG in Enterprise Systems</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">Blog Creation</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#problem">Problem</a>
+        <a href="#rag">RAG</a>
+        <a href="#usecases">Use Cases</a>
+        <a href="#future">Future</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>RAG in Enterprise Data Systems</h1>
+    <p class="subtitle">From scattered data to intelligent decision-making</p>
+
+    <p>
+        Enterprises today are not facing a shortage of data — they are facing a shortage of accessible, meaningful data.
+        Information exists across dashboards, CRMs, PDFs, and internal systems, but retrieving the right insight at the right time remains a challenge.
+    </p>
+
+    <p>
+        While exploring this topic, what stood out to me is how much time is actually spent not on analysis, but on searching for the right data.
+        Retrieval-Augmented Generation (RAG) addresses this by combining retrieval systems with AI models, enabling accurate and context-aware responses.
+    </p>
+
+    <p>
+        During my exploration, I also experimented with simple data-fetching workflows using APIs to understand how real-time data can be integrated into AI responses.
+        This helped me better understand how RAG systems operate in practical scenarios.
+    </p>
+</section>
+
+<div class="layout">
+
+    <aside class="left-panel">
+
+        <div class="panel-card">
+            <h4>System Insight</h4>
+            <p>
+                RAG improves enterprise efficiency by combining semantic search with AI reasoning, reducing dependency on manual data lookup.
+            </p>
+        </div>
+
+        <div class="panel-card code-box">
+            <h4>Pipeline Flow</h4>
+            <pre>
+Query
+ ↓
+Embedding
+ ↓
+Vector Search
+ ↓
+Context Injection
+ ↓
+LLM Response
+            </pre>
+        </div>
+
+        <div class="panel-card stat-box">
+            <h4>Impact</h4>
+            <p><b>↓ 40%</b> Search Time</p>
+            <p><b>↑ Accuracy</b> in Insights</p>
+        </div>
+
+    </aside>
+
+    <main class="content">
+
+        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" class="section-img">
+
+        <section class="blog-section" id="problem">
+            <h2>The Enterprise Data Problem</h2>
+
+            <p>
+                Enterprise data is inherently fragmented. Organizations rely on multiple systems including databases,
+                analytics tools, and document repositories. While each system serves a purpose, they rarely integrate effectively.
+            </p>
+
+            <p>
+                In practice, this means employees often switch between tools just to answer a single question.
+                From what I observed, this constant context-switching is one of the biggest hidden inefficiencies in organizations.
+            </p>
+
+            <div class="card-container">
+                <div class="card">
+                    <h4>Time Inefficiency</h4>
+                    <p>Employees spend excessive time searching instead of analyzing.</p>
+                </div>
+
+                <div class="card">
+                    <h4>Data Silos</h4>
+                    <p>Information is isolated across multiple systems.</p>
+                </div>
+
+                <div class="card">
+                    <h4>Limited Accessibility</h4>
+                    <p>Non-technical users struggle to extract insights independently.</p>
+                </div>
+            </div>
+
+            <p>
+                Traditional BI tools provide structured insights, but they lack flexibility. Search systems, on the other hand,
+                lack contextual understanding. This creates a gap where data exists but is not easily usable.
+            </p>
+        </section>
+
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" class="section-img">
+
+        <section class="blog-section" id="rag">
+            <h2>How RAG Transforms Data Access</h2>
+
+            <p>
+                Retrieval-Augmented Generation enhances AI by grounding responses in real-time enterprise data.
+                Instead of generating answers blindly, it retrieves relevant information before generating a response.
+            </p>
+
+            <p>
+                What makes this interesting is that the model is no longer just predicting — it is actually referencing data.
+                This significantly improves reliability, especially in domains where accuracy matters.
+            </p>
+
+            <div class="steps">
+                <div class="step">Query</div>
+                <div class="step">Retrieve</div>
+                <div class="step">Context</div>
+                <div class="step">Generate</div>
+            </div>
+
+            <p>
+                From a system perspective, this simple pipeline changes how users interact with data —
+                turning static systems into interactive knowledge assistants.
+            </p>
+        </section>
+
+        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692" class="section-img">
+
+        <section class="blog-section" id="usecases">
+            <h2>Real-World Enterprise Applications</h2>
+
+            <p>
+                RAG is already being adopted across industries due to its ability to simplify complex workflows.
+            </p>
+
+            <div class="card-container">
+                <div class="card">
+                    <h4>Customer Support</h4>
+                    <p>AI systems retrieve knowledge base content and respond instantly.</p>
+                </div>
+
+                <div class="card">
+                    <h4>Finance & Analytics</h4>
+                    <p>Analysts can access reports without manually navigating dashboards.</p>
+                </div>
+
+                <div class="card">
+                    <h4>Healthcare</h4>
+                    <p>Supports faster access to patient data and research insights.</p>
+                </div>
+            </div>
+
+            <p>
+                These use cases highlight how RAG reduces manual effort and improves response accuracy across different teams.
+            </p>
+        </section>
+
+        <section class="blog-section" id="future">
+            <h2>Future of RAG in Enterprises</h2>
+
+            <p>
+                RAG is expected to become a core component of enterprise AI systems,
+                enabling seamless interaction between users and large datasets.
+            </p>
+
+            <p>
+                However, one important limitation I noticed is that the quality of output depends heavily on the quality of retrieved data.
+                If the underlying data is outdated or incomplete, the generated response can still be misleading.
+            </p>
+
+            <p>
+                Going forward, improvements in data pipelines, vector search, and governance will play a key role
+                in making RAG systems more robust and reliable.
+            </p>
+        </section>
+
+    </main>
+
+    <aside class="sidebar">
+
+        <div class="widget">
+            <h4>Why RAG Matters</h4>
+            <p>
+                Traditional AI models rely only on pre-trained knowledge, which often becomes outdated. 
+                RAG solves this by dynamically retrieving real-time data before generating responses, 
+                making AI systems more reliable and practical for enterprise environments.
+            </p>
+        </div>
+
+        <div class="widget">
+            <h4>RAG System Snapshot</h4>
+            <p><strong>Model Type:</strong> Retrieval-Augmented Generation</p>
+            <p><strong>Data Source:</strong> Enterprise Documents, APIs</p>
+            <p><strong>Retrieval:</strong> Vector Search (Embeddings)</p>
+            <p><strong>Latency:</strong> ~300–800 ms/query</p>
+            <p><strong>Accuracy Boost:</strong> +35% vs standalone LLM</p>
+            <p><strong>Use Case:</strong> Real-time decision support</p>
+        </div>
+
+    </aside>
+
+</div>
+
+<footer>
+    <p>© 2026 Anusha | Blog Creation | RAG in Enterprise Data Systems</p>
+</footer>
+
+</body>
+</html>
